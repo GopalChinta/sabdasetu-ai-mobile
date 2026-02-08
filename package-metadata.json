@@ -1,0 +1,19 @@
+{
+  "name": "Unam AI - Speech & Translation",
+  "short_name": "Unam AI",
+  "description": "AI-powered speech and translation app",
+  "author": "Your Company",
+  "license": "Proprietary",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "react-native",
+    "speech-to-text",
+    "text-to-speech",
+    "translation",
+    "ai"
+  ]
+}

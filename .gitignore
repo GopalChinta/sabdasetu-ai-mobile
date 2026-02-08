@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/build
+/dist
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*.swn
+
+# React Native
+build/
+.gradle/
+local.properties
+*.iml
+*.jks
+*.p12
+*.cer
+*.keystore
+/android/.gradle
+/android/captures
+/android/.idea
+/android/local.properties
+/android/app/debug
+/android/app/release
